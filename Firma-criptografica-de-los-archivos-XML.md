@@ -1,5 +1,37 @@
 # Firma criptografica de los archivos XML
+Firma XAdES-EPES v.1.3.2. o superior.
+Este nodo, por medio del estándar de XAdES permite
+realizar varias firmas al documento XML, con el fin que el
+emisor pueda cumplir con lo estipulado en la normativa
+vigente, con relación a que todo comprobante debe de ser
+firmado por el emisor electrónico, y adicionalmente en
+aquellos casos donde el “Emisor-receptor-electrónico”
+requiera que dicho comprobante cuente con la firma del
+receptor con el objetivo de cumplir con lo establecido en la
+Ley 8454 denominada “Ley de certificados, firmas digitales
+y documentos electrónicos”, para que dicho comprobante
+se convierta en un título ejecutivo tal como lo establece los
+artículos 460 y 460 bis del código de comercio, lo pueda
+hacer sin ningún problema.
+Por otra parte todo archivo XML generado por un emisorreceptor
+electrónico y receptor electrónico-no emisor, que
+se encuentre obligado hacer uso de comprobantes
+electrónicos debe de ser enviado a la Dirección General de
+Tributacion para su respectiva validación una vez generado
+y firmado por el emisor, esto conforme lo indicado en el
+artículo 9, de la resolución DGT-R-48-2016 del 7 de
+octubre de 2016 denominada “Comprobantes
+electrónicos”, no obstante el archivo XML del comprobante
+electrónico el cual además de contar con la firma del
+emisor se le incorpora la firma del receptor no se requiere
+que sea enviado a la Dirección General de Tributacion al
+ser este comprobante únicamente para uso comercial, ya
+que para fines tributarios será válido el primer archivo
+enviado por el emisor conforme lo indicado en el artículo 9
+en mención, así como sus respectivos mensajes de
+confirmación.”
 
+[“ESPECIFICACIONES TÉCNICAS Y FORMATO DE LOS DOCUMENTOS ELECTRÓNICOS”](https://tribunet.hacienda.go.cr/docs/esquemas/2016/v4.1/ANEXOS_Y_ESTRUCTURAS_version_4.1.pdf)
 
 # Referencias
 * https://github.com/CRLibre/API_Hacienda/blob/master/api/contrib/signXML/Firmadohaciendacr.php
