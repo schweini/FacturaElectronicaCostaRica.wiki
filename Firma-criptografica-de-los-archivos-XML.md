@@ -1,5 +1,6 @@
 
 Firma XAdES-EPES v.1.3.2. o superior.
+
 Este nodo, por medio del estándar de XAdES permite
 realizar varias firmas al documento XML, con el fin que el
 emisor pueda cumplir con lo estipulado en la normativa
@@ -13,6 +14,7 @@ y documentos electrónicos”, para que dicho comprobante
 se convierta en un título ejecutivo tal como lo establece los
 artículos 460 y 460 bis del código de comercio, lo pueda
 hacer sin ningún problema.
+
 Por otra parte todo archivo XML generado por un emisorreceptor
 electrónico y receptor electrónico-no emisor, que
 se encuentre obligado hacer uso de comprobantes
@@ -31,7 +33,8 @@ enviado por el emisor conforme lo indicado en el artículo 9
 en mención, así como sus respectivos mensajes de
 confirmación.”
 
-[“ESPECIFICACIONES TÉCNICAS Y FORMATO DE LOS DOCUMENTOS ELECTRÓNICOS”](https://tribunet.hacienda.go.cr/docs/esquemas/2016/v4.1/ANEXOS_Y_ESTRUCTURAS_version_4.1.pdf)
+
+Fuente: [“ESPECIFICACIONES TÉCNICAS Y FORMATO DE LOS DOCUMENTOS ELECTRÓNICOS”](https://tribunet.hacienda.go.cr/docs/esquemas/2016/v4.1/ANEXOS_Y_ESTRUCTURAS_version_4.1.pdf)
 
 # Referencias
 * https://github.com/CRLibre/API_Hacienda/blob/master/api/contrib/signXML/Firmadohaciendacr.php
