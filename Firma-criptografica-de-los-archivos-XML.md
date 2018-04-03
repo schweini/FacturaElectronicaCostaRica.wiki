@@ -1,4 +1,4 @@
-# Firma criptografica de los archivos XML
+
 Firma XAdES-EPES v.1.3.2. o superior.
 Este nodo, por medio del estándar de XAdES permite
 realizar varias firmas al documento XML, con el fin que el
