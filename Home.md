@@ -2,6 +2,14 @@
 
 La idea es documentar publicamente como se desarolla e implementa la factura electronica de Costa Rica.
 
+# paso-a-paso
+* crear XML de factura - inv2xml
+* firmar XML - xmlsec
+* obtener OAUTH token (cada vez?) - curl
+* crear JSON (incluye el XML) - xml2json
+* enviar JSON a Hacienda - curl
+* comprobar si factura ha sido aceptada - curl/cron
+
 # Referencias
 * [Crear archivos XML desde los XSD para pruebas (quitar la parte signature antes)](http://xsd2xml.com/)
 * [archivos .xsd (definiciones de estructure de los archivos XML)](https://tribunet.hacienda.go.cr/FormatosYEstructurasXML.jsp#)
