@@ -1,5 +1,5 @@
 
-Buena referncia en: https://www.flecharoja.com/blog/2017-12/mh-guia-idp/
+Buena referencia en: https://www.flecharoja.com/blog/2017-12/mh-guia-idp/
 
 Por ejemplo:
 `curl -X "POST" "https://idp.comprobanteselectronicos.go.cr/auth/realms/rut-stag/protocol/openid-connect/token" \`
