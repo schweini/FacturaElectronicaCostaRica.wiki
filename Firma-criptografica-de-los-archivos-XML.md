@@ -40,6 +40,7 @@ Fuente: [“ESPECIFICACIONES TÉCNICAS Y FORMATO DE LOS DOCUMENTOS ELECTRÓNICOS
 `xmlsec1 sign --pkcs12 01234567890.p12 --pwd 1234  factura.notSigned.xml > factura.signed.xml`
 
 # mandar a hacienda:
+* obtener tokens y eso: https://www.flecharoja.com/blog/2017-12/mh-guia-idp/
 `curl`
 
 # Referencias
