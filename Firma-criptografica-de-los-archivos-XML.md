@@ -39,6 +39,9 @@ Fuente: [“ESPECIFICACIONES TÉCNICAS Y FORMATO DE LOS DOCUMENTOS ELECTRÓNICOS
 # Intentando usar xmlsec:
 `xmlsec1 sign --pkcs12 01234567890.p12 --pwd 1234  factura.notSigned.xml > factura.signed.xml`
 
+# mandar a hacienda:
+`curl`
+
 # Referencias
 * https://github.com/CRLibre/API_Hacienda/blob/master/api/contrib/signXML/Firmadohaciendacr.php
 * https://github.com/johann04/xades-signer-cr
