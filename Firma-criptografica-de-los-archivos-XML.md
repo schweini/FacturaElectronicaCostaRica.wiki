@@ -42,3 +42,4 @@ Fuente: [“ESPECIFICACIONES TÉCNICAS Y FORMATO DE LOS DOCUMENTOS ELECTRÓNICOS
 * https://github.com/luisgoncalves/xades4j/issues/134
 * https://social.msdn.microsoft.com/Forums/es-ES/18166d00-8f90-48fb-8154-0563fe6f8229/firmar-xml-con-xadesepes?forum=dotnetes
 * XMLSIGs (microsoft) https://msdn.microsoft.com/en-us/library/ms996502.aspx
+* https://github.com/PeculiarVentures/xadesjs/issues/54
