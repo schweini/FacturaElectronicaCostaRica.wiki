@@ -36,6 +36,9 @@
 
 Fuente: [“ESPECIFICACIONES TÉCNICAS Y FORMATO DE LOS DOCUMENTOS ELECTRÓNICOS”](https://tribunet.hacienda.go.cr/docs/esquemas/2016/v4.1/ANEXOS_Y_ESTRUCTURAS_version_4.1.pdf)
 
+# Intentando usar xmlsec:
+`xmlsec1 sign --pkcs12 01234567890.p12 --pwd 1234  factura.notSigned.xml > factura.signed.xml`
+
 # Referencias
 * https://github.com/CRLibre/API_Hacienda/blob/master/api/contrib/signXML/Firmadohaciendacr.php
 * https://github.com/johann04/xades-signer-cr
