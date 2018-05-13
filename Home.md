@@ -11,6 +11,7 @@ La idea es documentar publicamente como se desarolla e implementa la factura ele
 * comprobar si factura ha sido aceptada - curl/cron
 
 # Referencias
+* Implementacion de CRLibre: https://github.com/CRLibre/API_Hacienda
 * [Crear archivos XML desde los XSD para pruebas (quitar la parte signature antes)](http://xsd2xml.com/)
 * [archivos .xsd (definiciones de estructure de los archivos XML)](https://tribunet.hacienda.go.cr/FormatosYEstructurasXML.jsp#)
 * [como obtener datos de acceso y llaves criptograficas](http://www.hacienda.go.cr/docs/59dbd913c8200_Folleto%20de%20Llave%20Criptograficav2.pdf)
