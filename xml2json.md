@@ -1,5 +1,7 @@
 API endpoint doc: https://tribunet.hacienda.go.cr/docs/esquemas/2016/v4.2/comprobantes-electronicos-api.html#
 
+`cat factura.xml |base64 -w0`
+
 https://flecharoja.com/blog/2017-11/integracion-factura-digital/
 
 
