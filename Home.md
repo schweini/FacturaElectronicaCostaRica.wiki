@@ -11,6 +11,17 @@ La idea es documentar publicamente como se desarolla e implementa la factura ele
 * comprobar si factura ha sido aceptada - curl/cron
 
 
+``
+
+    506 country
+    121017 date
+    000205860860 id
+    	001 sucursal
+    	00001 caja
+    	01 tipo de comprobante 01 fact, 02 debito, 03 credito, 04 tiquete, 05, aceptacion, 06 confirmacion parcial, 07 confirmacion rechazo
+    	0000000187 serial
+    1 status 01 normal, 02 contingencia/reemplazo, 03 sin internet
+    00000644 security code
 
 
 # Referencias
