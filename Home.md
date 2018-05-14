@@ -11,6 +11,8 @@ La idea es documentar publicamente como se desarolla e implementa la factura ele
 * comprobar si factura ha sido aceptada - curl/cron
 
 # Referencias
+* Requisitos de los comprobantes electrónicos http://www.hacienda.go.cr/docs/592da5480729b_Requisitos%20de%20la%20factura%20electronica.pdf
+* https://www.colegiocienciaseconomicas.cr/documentos/desarrollo-profesional/junio/charla-Factura-Electronica.pdf
 * Implementacion de CRLibre: https://github.com/CRLibre/API_Hacienda
 * [Crear archivos XML desde los XSD para pruebas (quitar la parte signature antes)](http://xsd2xml.com/)
 * [archivos .xsd (definiciones de estructure de los archivos XML)](https://tribunet.hacienda.go.cr/FormatosYEstructurasXML.jsp#)
