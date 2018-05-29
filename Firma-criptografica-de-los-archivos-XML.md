@@ -36,7 +36,32 @@
 
 Fuente: [“ESPECIFICACIONES TÉCNICAS Y FORMATO DE LOS DOCUMENTOS ELECTRÓNICOS”](https://tribunet.hacienda.go.cr/docs/esquemas/2016/v4.1/ANEXOS_Y_ESTRUCTURAS_version_4.1.pdf)
 
-# Intentando usar xmlsec:
+# parece funcionar con xmlsec1 !!!:
+ # agregar este texto antes del final del XML (justo antes del </FacturaElectronica>
+```
+  <ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#"">
+    <ds:SignedInfo>
+      <ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+      <ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+      <ds:Reference>
+        <ds:Transforms>
+          <ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+        </ds:Transforms>
+        <ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+        <ds:DigestValue />
+      </ds:Reference>
+      <ds:Reference Type="http://uri.etsi.org/01903#SignedProperties">
+        <ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+        <ds:DigestValue />
+      </ds:Reference>
+    </ds:SignedInfo>
+    <ds:SignatureValue />
+    <ds:KeyInfo>
+      <ds:X509Data />
+    </ds:KeyInfo>
+  </ds:Signature>
+```
+Correr el siguiente comando:
 `xmlsec1 sign --pkcs12 01234567890.p12 --pwd 1234  factura.notSigned.xml > factura.signed.xml`
 
 # mandar a hacienda:
