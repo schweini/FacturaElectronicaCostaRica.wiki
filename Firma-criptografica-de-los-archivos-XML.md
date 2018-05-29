@@ -37,6 +37,7 @@
 Fuente: [“ESPECIFICACIONES TÉCNICAS Y FORMATO DE LOS DOCUMENTOS ELECTRÓNICOS”](https://tribunet.hacienda.go.cr/docs/esquemas/2016/v4.1/ANEXOS_Y_ESTRUCTURAS_version_4.1.pdf)
 
 # parece funcionar con xmlsec1 !!!:
+# (mentira, todavia no)
  # agregar este texto antes del final del XML (justo antes del </FacturaElectronica>
 ```
   <ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
