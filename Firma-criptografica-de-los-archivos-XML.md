@@ -39,7 +39,7 @@ Fuente: [“ESPECIFICACIONES TÉCNICAS Y FORMATO DE LOS DOCUMENTOS ELECTRÓNICOS
 # parece funcionar con xmlsec1 !!!:
  # agregar este texto antes del final del XML (justo antes del </FacturaElectronica>
 ```
-  <ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#"">
+  <ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
     <ds:SignedInfo>
       <ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
       <ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
